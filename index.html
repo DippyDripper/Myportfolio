@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <title>Mandip Shrestha | Portfolio</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="#" class="logo">Mandip Shrestha</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+      <a href="https://github.com/DippyDripper" target="_blank">
+        <button class="visit-btn">Visit Github</button>
+      </a>
+    </header>
+
+    <main>
+      <section class="about" id="about">
+        <div class="about-container">
+          <img src="images/mypic.jpg" alt="Mandip Shrestha" />
+          <div class="info-box">
+            <div class="text">
+              <h3>Hello, I'm</h3>
+              <h1>Mandip Shrestha</h1>
+              <span class="multiple-text">Freelancer</span>
+            </div>
+
+            <div class="btn-group">
+              <a href="Resume.pdf" download class="btn">Download CV</a>
+              <a href="#contact" class="btn">Contact</a>
+            </div>
+
+            <div class="socials">
+              <a
+                href="https://www.linkedin.com/in/dippy-dripper-385856322"
+                target="_blank"
+              >
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="https://github.com/DippyDripper" target="_blank">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="experience-info">
+          <div class="grid">
+            <div class="grid-card">
+              <i class="fa-solid fa-code"></i>
+              <span>Freelancer</span>
+              <h3>1 Year</h3>
+              <p>Worked with clients to build modern business websites.</p>
+            </div>
+            <div class="grid-card">
+              <i class="fa-solid fa-calculator"></i>
+              <span>Accountant</span>
+              <h3>6 Months</h3>
+              <p>Performed accounting tasks in a private firm.</p>
+            </div>
+            <div class="grid-card">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Investor & Trader</span>
+              <h3>2 Years</h3>
+              <p>Engaged in personal finance, savings, and trading.</p>
+            </div>
+            <div class="grid-card">
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Digital Marketer</span>
+              <h3>6 Months</h3>
+              <p>Founded and led a digital product selling company.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slideshow-section">
+        <h2 class="section-title">Gallery</h2>
+        <div class="slideshow">
+          <img src="images/1.jpg" class="slide active" alt="Slide 1" />
+          <img src="images/2.jpg" class="slide" alt="Slide 2" />
+          <img src="images/3.jpg" class="slide" alt="Slide 3" />
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <h2 class="section-title">Recent Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <img src="images/snake.png" alt="Snake Game" />
+            <h3>Snake Game</h3>
+            <p>A classic snake game clone made using JavaScript.</p>
+            <div class="btn-group">
+              <a href="#" class="btn">Live Demo</a>
+              <a href="#" class="btn">GitHub Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="images/tic.png" alt="Tic Tac Toe" />
+            <h3>Tic Tac Toe</h3>
+            <p>A web version of the classic Tic Tac Toe game.</p>
+            <div class="btn-group">
+              <a href="#" class="btn">Live Demo</a>
+              <a href="#" class="btn">GitHub Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="images/cal.jpg" alt="Calculator" />
+            <h3>Scientific Calculator</h3>
+            <p>A web-based calculator replicating a scientific calculator.</p>
+            <div class="btn-group">
+              <a href="#" class="btn">Live Demo</a>
+              <a href="#" class="btn">GitHub Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="input-box">
+          <h2 class="section-title">Contact Me</h2>
+          <form action="#" method="post">
+            <div class="input">
+              <input type="email" placeholder="example@email.com" required />
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <button type="submit" class="btn">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="copyright">&copy; 2025 Mandip Shrestha. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
